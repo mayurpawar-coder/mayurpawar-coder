@@ -1,16 +1,9 @@
 
-<!--
-  MAYUR GANESH PAWAR
-  Professional Cybersecurity GitHub Profile
-  Version: 5.0
-  Theme: Midnight Navy & Cyber Cyan
--->
-
 <!-- ==================== HERO BANNER ==================== -->
 
 <p align="center">
   <a href="https://mayurpawar06.vercel.app/">
-    <img src="./assets/github-banner.webp" width="100%" alt="Mayur Ganesh Pawar | SOC L1 Analyst (Entry-Level) | Monitor. Detect. Investigate. Defend." />
+    <img src="./assets/github-banner.webp" width="100%" alt="Mayur Ganesh Pawar — SOC L1 Analyst (Entry-Level) — Monitor. Detect. Investigate. Defend." />
   </a>
 </p>
 
@@ -24,8 +17,8 @@
 
 <p align="center">
   <img src="https://img.shields.io/badge/OPEN_TO_OPPORTUNITIES-15803D?style=for-the-badge" alt="Open to opportunities" />
-  <img src="https://img.shields.io/badge/CYBERSECURITY-0B192C?style=for-the-badge" alt="Cybersecurity" />
-  <img src="https://img.shields.io/badge/SECURITY_OPERATIONS-0284C7?style=for-the-badge" alt="Security Operations" />
+  <img src="https://img.shields.io/badge/CYBERSECURITY-075985?style=for-the-badge" alt="Cybersecurity" />
+  <img src="https://img.shields.io/badge/SECURITY_OPERATIONS-0E7490?style=for-the-badge" alt="Security Operations" />
 </p>
 
 <p align="center">
@@ -33,33 +26,30 @@
 </p>
 
 <p align="center">
-  <a href="https://mayurpawar06.vercel.app/">
-    <img src="https://img.shields.io/badge/PORTFOLIO-0F172A?style=for-the-badge&logo=vercel&logoColor=white" alt="Professional Portfolio" />
-  </a>
-  <a href="https://www.linkedin.com/in/mayur-pawar-071081344/">
-    <img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-  <a href="https://www.kaggle.com/mayurganeshpawar">
-    <img src="https://img.shields.io/badge/KAGGLE-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white" alt="Kaggle" />
-  </a>
-  <a href="https://www.credly.com/users/mayur-pawar.4e490cbb">
-    <img src="https://img.shields.io/badge/CREDLY-FF6B00?style=for-the-badge&logo=credly&logoColor=white" alt="Credly" />
-  </a>
+  <a href="https://mayurpawar06.vercel.app/"><img src="https://img.shields.io/badge/PORTFOLIO-075985?style=for-the-badge&logo=vercel&logoColor=white" alt="Professional Portfolio" /></a>
+  <a href="https://www.linkedin.com/in/mayur-pawar-071081344/"><img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://www.kaggle.com/mayurganeshpawar"><img src="https://img.shields.io/badge/KAGGLE-0369A1?style=for-the-badge&logo=kaggle&logoColor=white" alt="Kaggle" /></a>
+  <a href="https://www.credly.com/users/mayur-pawar.4e490cbb"><img src="https://img.shields.io/badge/CREDLY-B45309?style=for-the-badge&logo=credly&logoColor=white" alt="Credly" /></a>
 </p>
 
 ---
 
-<!-- ==================== QUICK NAVIGATION ==================== -->
+<!-- ==================== PROFILE NAVIGATION ==================== -->
+
+<h3 align="center">EXPLORE MY PROFILE</h3>
 
 <p align="center">
-  <a href="#about-me">About</a> •
-  <a href="#featured-projects">Projects</a> •
-  <a href="#technical-skills">Skills</a> •
-  <a href="#internship-experience">Experience</a> •
-  <a href="#professional-credentials">Credentials</a> •
-  <a href="#education">Education</a> •
-  <a href="#github-activity">Activity</a> •
-  <a href="#connect-with-me">Connect</a>
+  <a href="#about-me"><img src="https://img.shields.io/badge/ABOUT_ME-075985?style=for-the-badge" alt="About Me" /></a>
+  <a href="#featured-projects"><img src="https://img.shields.io/badge/PROJECTS-0369A1?style=for-the-badge" alt="Featured Projects" /></a>
+  <a href="#technical-skills"><img src="https://img.shields.io/badge/SKILLS-0E7490?style=for-the-badge" alt="Technical Skills" /></a>
+  <a href="#internship-experience"><img src="https://img.shields.io/badge/EXPERIENCE-1D4ED8?style=for-the-badge" alt="Internship Experience" /></a>
+</p>
+
+<p align="center">
+  <a href="#professional-credentials"><img src="https://img.shields.io/badge/CREDENTIALS-0F766E?style=for-the-badge" alt="Professional Credentials" /></a>
+  <a href="#education"><img src="https://img.shields.io/badge/EDUCATION-334155?style=for-the-badge" alt="Education" /></a>
+  <a href="#github-activity"><img src="https://img.shields.io/badge/ACTIVITY-075985?style=for-the-badge" alt="GitHub Activity" /></a>
+  <a href="#connect-with-me"><img src="https://img.shields.io/badge/CONNECT-0369A1?style=for-the-badge" alt="Connect With Me" /></a>
 </p>
 
 ---
@@ -68,36 +58,60 @@
 
 ## About Me
 
-<img align="right" src="./assets/mayur-portrait.webp" width="220" alt="Mayur Ganesh Pawar — illustrative cybersecurity-themed portrait" />
+<p align="center">
+  <img src="./assets/mayur-portrait.webp" width="240" alt="Mayur Ganesh Pawar — AI-generated cybersecurity-themed portrait" />
+</p>
 
 I am a **Bachelor of Computer Applications (Information Technology)** student at **Deogiri College**, targeting an entry-level **Security Operations Centre (SOC) Analyst** role.
 
-My professional interests include security monitoring, SIEM concepts, security log analysis, threat detection, phishing analysis, Linux, network security and Python-based security automation.
+My primary interests include defensive cybersecurity, security monitoring, SIEM concepts, security log analysis, threat detection, phishing analysis, Linux, network security and Python-based security automation.
 
-I have completed internships in **Cybersecurity** and **Data Analytics with AI**, earned the **Google Cybersecurity Professional Certificate**, and developed a Python-based **Security Log Analyzer Agent** using agentic AI and the Model Context Protocol.
+I have completed internships in **Cybersecurity** and **Data Analytics with AI**, earned the **Google Cybersecurity Professional Certificate**, and developed practical projects combining cybersecurity, data analytics and agentic AI.
 
-I am interested in combining cybersecurity fundamentals, analytical thinking and responsible automation to support evidence-driven security investigations.
+I am particularly interested in exploring how responsible artificial intelligence and automation can support security event analysis, suspicious activity identification and evidence-driven investigations.
 
-**Career Objective**
+### Professional Objective
 
-To establish a career in security operations, contribute to effective threat detection and investigation workflows, and continuously develop my technical capabilities through practical experience.
+To establish a career in security operations, contribute to effective threat detection and investigation workflows, and continuously strengthen my technical and analytical capabilities through practical experience.
 
-<br clear="all" />
+<!-- ==================== PROFESSIONAL FOCUS ==================== -->
 
-### Professional Snapshot
+### Professional Focus
 
-| Category | Details |
-| :--- | :--- |
-| Target Role | SOC Analyst — Level 1 |
-| Career Stage | Entry-Level |
-| Primary Domain | Cybersecurity & Security Operations |
-| Core Focus | Log Analysis, Threat Detection, SIEM Concepts |
-| Programming | Python, SQL |
-| Operating Systems | Linux, Kali Linux |
-| Emerging Focus | AI-Powered Security Automation |
-| Education | BCA — Information Technology |
-| Location | Maharashtra, India |
-| Availability | Entry-Level Roles & Cybersecurity Internships |
+<table>
+  <tr>
+    <td align="center" width="50%">
+      <img src="https://img.shields.io/badge/SECURITY_OPERATIONS-075985?style=for-the-badge" alt="Security Operations" />
+      <br/><br/>
+      SIEM Concepts · Log Analysis
+      <br/>
+      Alert Triage · Threat Detection
+    </td>
+    <td align="center" width="50%">
+      <img src="https://img.shields.io/badge/SECURITY_AUTOMATION-0369A1?style=for-the-badge" alt="Security Automation" />
+      <br/><br/>
+      Python · Agentic AI
+      <br/>
+      Google ADK · FastMCP
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="50%">
+      <img src="https://img.shields.io/badge/DEFENSIVE_SECURITY-0E7490?style=for-the-badge" alt="Defensive Security" />
+      <br/><br/>
+      Phishing Analysis · Network Security
+      <br/>
+      IAM · Incident Response Concepts
+    </td>
+    <td align="center" width="50%">
+      <img src="https://img.shields.io/badge/PROFESSIONAL_DEVELOPMENT-0F766E?style=for-the-badge" alt="Professional Development" />
+      <br/><br/>
+      BCA Information Technology
+      <br/>
+      Google Cybersecurity Certificate
+    </td>
+  </tr>
+</table>
 
 ---
 
@@ -105,41 +119,44 @@ To establish a career in security operations, contribute to effective threat det
 
 ## Featured Projects
 
-Practical projects exploring defensive cybersecurity, agentic AI, security automation, data analytics and web development.
+Practical projects exploring cybersecurity, intelligent automation, data analytics and application development.
 
-| Project | Technical Domain | Explore |
-| :--- | :--- | :--- |
-| Security Log Analyzer Agent | Cybersecurity & Agentic AI | [Repository](https://github.com/mayurpawar-coder/security-log-analyzer-agent) |
-| Global Cybersecurity Threats Analysis | Cybersecurity Data Analytics | [Repository](https://github.com/mayurpawar-coder/cybersecurity-threats-analysis) |
-| Phishing URL Awareness Checker | Security Awareness | Details Below |
-| Cybersecurity Portfolio | Professional Web Development | [Live Website](https://mayurpawar06.vercel.app/) |
-| Education Hub | Full-Stack Academic Development | [Repository](https://github.com/mayurpawar-coder/education_hub) |
-
----
+<!-- ==================== SECURITY LOG ANALYZER ==================== -->
 
 ### 01 — Security Log Analyzer Agent
 
-![Cybersecurity](https://img.shields.io/badge/CYBERSECURITY-0284C7?style=flat-square)
-![Agentic AI](https://img.shields.io/badge/AGENTIC_AI-7C3AED?style=flat-square)
-![Python](https://img.shields.io/badge/PYTHON-3776AB?style=flat-square&logo=python&logoColor=white)
-![Year](https://img.shields.io/badge/2026-475569?style=flat-square)
+<p>
+  <img src="https://img.shields.io/badge/CYBERSECURITY-075985?style=flat-square" alt="Cybersecurity" />
+  <img src="https://img.shields.io/badge/AGENTIC_AI-6D28D9?style=flat-square" alt="Agentic AI" />
+  <img src="https://img.shields.io/badge/PYTHON-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
+  <img src="https://img.shields.io/badge/2026-334155?style=flat-square" alt="Project year 2026" />
+</p>
 
-**Agentic AI for SOC Automation**
-
-A Python-based agentic AI system designed to parse raw security logs and flag suspicious activity to support security operations workflows.
-
-**Technical highlights:**
-
-- Developed custom MCP tools using FastMCP.
-- Integrated Google Agent Development Kit (ADK).
-- Used Gemini 2.5 Flash as the AI model.
-- Implemented `parse_logs` and `detect_threats` tools.
-- Explored AI-assisted security log analysis.
+<table>
+  <tr>
+    <td>
+      <strong>AI-Assisted Security Log Analysis</strong>
+      <p>A Python-based agentic AI project designed to parse raw security logs and flag suspicious activity for further investigation.</p>
+      <strong>Technical Highlights</strong>
+      <ul>
+        <li>Custom MCP tools developed using FastMCP.</li>
+        <li>Google Agent Development Kit integration.</li>
+        <li>Gemini 2.5 Flash as the project AI model.</li>
+        <li>Security log parsing through <code>parse_logs</code>.</li>
+        <li>Suspicious activity identification through <code>detect_threats</code>.</li>
+      </ul>
+      <strong>Technology Stack</strong>
+      <p>Python · Google ADK · Gemini 2.5 Flash · FastMCP · Model Context Protocol</p>
+      <a href="https://github.com/mayurpawar-coder/security-log-analyzer-agent"><img src="https://img.shields.io/badge/SOURCE_CODE-181717?style=for-the-badge&logo=github&logoColor=white" alt="View source code" /></a>
+      <a href="https://mayurpawar06.vercel.app/projects/security-log-analyzer-agent"><img src="https://img.shields.io/badge/CASE_STUDY-0369A1?style=for-the-badge" alt="View project case study" /></a>
+    </td>
+  </tr>
+</table>
 
 <details>
-<summary><strong>View project architecture, technology stack and limitations</strong></summary>
+<summary><strong>Explore Technical Architecture and Project Scope</strong></summary>
 
-<br>
+<br/>
 
 #### Conceptual Architecture
 
@@ -153,203 +170,168 @@ flowchart TD
     E --> G[Analysis Results]
     F --> G
     G --> H[Suspicious Activity Flags]
-    H --> I[Human Analyst Review]
+    H --> I[Recommended Human Review]
+
+    classDef primary fill:#075985,color:#ffffff,stroke:#38bdf8;
+    classDef secondary fill:#334155,color:#ffffff,stroke:#94a3b8;
+    classDef review fill:#0f766e,color:#ffffff,stroke:#5eead4;
+
+    class A,B,D primary;
+    class C,E,F,G,H secondary;
+    class I review;
 ```
 
-The diagram illustrates the conceptual project workflow, including a recommended human review stage. It is not a verified runtime execution trace.
+#### Project Objective
 
-#### Technology Stack
+Explore how agentic AI and custom security tools can assist with security log analysis and suspicious activity identification.
 
-<p>
-  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
-  <img src="https://img.shields.io/badge/FastMCP-111827?style=flat-square" alt="FastMCP" />
-  <img src="https://img.shields.io/badge/Google_ADK-4285F4?style=flat-square&logo=google&logoColor=white" alt="Google ADK" />
-  <img src="https://img.shields.io/badge/Gemini_2.5_Flash-8E75B2?style=flat-square" alt="Gemini 2.5 Flash" />
-  <img src="https://img.shields.io/badge/MCP-111827?style=flat-square" alt="Model Context Protocol" />
-</p>
+#### Scope and Limitations
 
-#### Project Scope
-
-- Security log parsing.
-- Suspicious activity identification.
-- Agentic AI and MCP integration.
-- Educational SOC automation workflows.
-
-#### Limitations
-
-This project is an educational security automation implementation. Suspicious activity flags require further investigation and human validation.
-
-Detection accuracy and production readiness have not been independently established.
+- Educational cybersecurity and security automation project.
+- Suspicious activity flags require human investigation and validation.
+- The diagram represents the conceptual architecture rather than a verified runtime execution trace.
+- Detection accuracy and production readiness have not been independently established.
 
 </details>
 
-<p>
-  <a href="https://github.com/mayurpawar-coder/security-log-analyzer-agent">
-    <img src="https://img.shields.io/badge/SOURCE_CODE-181717?style=for-the-badge&logo=github&logoColor=white" alt="Security Log Analyzer Agent source code" />
-  </a>
-  <a href="https://mayurpawar06.vercel.app/projects/security-log-analyzer-agent">
-    <img src="https://img.shields.io/badge/CASE_STUDY-0284C7?style=for-the-badge" alt="Security Log Analyzer Agent case study" />
-  </a>
-</p>
-
----
+<!-- ==================== CYBERSECURITY DATA ANALYTICS ==================== -->
 
 ### 02 — Global Cybersecurity Threats Analysis (2015–2024)
 
-![Data Analytics](https://img.shields.io/badge/DATA_ANALYTICS-0284C7?style=flat-square)
-![Python](https://img.shields.io/badge/PYTHON-3776AB?style=flat-square&logo=python&logoColor=white)
-![Internship Project](https://img.shields.io/badge/INTERNSHIP_PROJECT-475569?style=flat-square)
+<p>
+  <img src="https://img.shields.io/badge/DATA_ANALYTICS-075985?style=flat-square" alt="Data Analytics" />
+  <img src="https://img.shields.io/badge/PYTHON-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
+  <img src="https://img.shields.io/badge/INTERNSHIP_PROJECT-334155?style=flat-square" alt="Internship Project" />
+</p>
 
-A cybersecurity-focused exploratory data analysis project based on a public Kaggle dataset covering global cybersecurity threats from 2015 to 2024.
-
-**Project highlights:**
-
-- Data cleaning and preparation.
-- Exploratory data analysis using Python.
-- Analysis of historical cybersecurity threat data.
-- Preparation and submission of project code, report and GitHub repository.
+<table>
+  <tr>
+    <td>
+      <strong>Cybersecurity Data Analytics</strong>
+      <p>An exploratory data analysis project using a public Kaggle dataset covering global cybersecurity threats from 2015 to 2024.</p>
+      <strong>Project Highlights</strong>
+      <ul>
+        <li>Data cleaning and preparation.</li>
+        <li>Exploratory data analysis using Python.</li>
+        <li>Analysis of historical cybersecurity threat data.</li>
+        <li>Preparation of project code and analytical report.</li>
+      </ul>
+      <strong>Technology Stack</strong>
+      <p>Python · Pandas · Jupyter Notebook · Exploratory Data Analysis</p>
+      <a href="https://github.com/mayurpawar-coder/cybersecurity-threats-analysis"><img src="https://img.shields.io/badge/SOURCE_CODE-181717?style=for-the-badge&logo=github&logoColor=white" alt="View analytics project source code" /></a>
+    </td>
+  </tr>
+</table>
 
 <details>
-<summary><strong>View methodology and project context</strong></summary>
+<summary><strong>Explore Analysis Methodology</strong></summary>
 
-<br>
-
-#### Analysis Workflow
+<br/>
 
 ```mermaid
-flowchart LR
+flowchart TD
     A[Public Dataset] --> B[Data Cleaning]
-    B --> C[Exploratory Analysis]
+    B --> C[Exploratory Data Analysis]
     C --> D[Interpretation]
     D --> E[Project Report]
+
+    classDef primary fill:#075985,color:#ffffff,stroke:#38bdf8;
+    classDef secondary fill:#0f766e,color:#ffffff,stroke:#5eead4;
+
+    class A,B,C,D primary;
+    class E secondary;
 ```
 
-#### Technology Stack
-
-Python · Pandas · Jupyter Notebook · Exploratory Data Analysis
-
-#### Project Context
-
-Completed as the final project of the six-week IBM SkillsBuild Data Analytics with AI program in association with AICTE and BharatCares.
+Completed as the final project of the IBM SkillsBuild Data Analytics with AI program in association with AICTE and BharatCares.
 
 </details>
 
-<p>
-  <a href="https://github.com/mayurpawar-coder/cybersecurity-threats-analysis">
-    <img src="https://img.shields.io/badge/SOURCE_CODE-181717?style=for-the-badge&logo=github&logoColor=white" alt="Cybersecurity Threats Analysis source code" />
-  </a>
-</p>
-
----
+<!-- ==================== PHISHING AWARENESS ==================== -->
 
 ### 03 — Phishing URL Awareness Checker
 
-![Security Awareness](https://img.shields.io/badge/SECURITY_AWARENESS-0284C7?style=flat-square)
-![Python](https://img.shields.io/badge/PYTHON-3776AB?style=flat-square&logo=python&logoColor=white)
+<p>
+  <img src="https://img.shields.io/badge/PHISHING_AWARENESS-075985?style=flat-square" alt="Phishing Awareness" />
+  <img src="https://img.shields.io/badge/PYTHON-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
+  <img src="https://img.shields.io/badge/EDUCATIONAL_PROJECT-334155?style=flat-square" alt="Educational Project" />
+</p>
 
-A Python-based educational mini-project focused on recognizing suspicious URL characteristics and promoting phishing awareness.
+<table>
+  <tr>
+    <td>
+      <strong>Python-Based Security Awareness</strong>
+      <p>An educational mini-project focused on identifying suspicious URL characteristics and promoting phishing awareness.</p>
+      <ul>
+        <li>URL inspection fundamentals.</li>
+        <li>Suspicious URL pattern recognition.</li>
+        <li>Phishing awareness.</li>
+        <li>Python-based security scripting.</li>
+      </ul>
+      <strong>Technology Stack:</strong> Python
+      <p><strong>Limitation:</strong> This educational tool does not provide a definitive verdict that a URL is malicious or safe.</p>
+    </td>
+  </tr>
+</table>
 
-<details>
-<summary><strong>View project scope and limitations</strong></summary>
-
-<br>
-
-#### Project Focus
-
-- URL inspection fundamentals.
-- Suspicious URL pattern recognition.
-- Phishing awareness.
-- Python-based security scripting.
-
-#### Technology Stack
-
-Python
-
-#### Limitations
-
-This is an educational awareness tool. It does not provide a definitive verdict that a URL is malicious or safe.
-
-</details>
-
----
+<!-- ==================== PROFESSIONAL PORTFOLIO ==================== -->
 
 ### 04 — Mayur Pawar Cybersecurity Portfolio
 
-![Status](https://img.shields.io/badge/STATUS-LIVE-15803D?style=flat-square)
-![Vercel](https://img.shields.io/badge/VERCEL-000000?style=flat-square&logo=vercel)
-![Portfolio](https://img.shields.io/badge/PROFESSIONAL_PORTFOLIO-0284C7?style=flat-square)
-
-A professional portfolio website showcasing my cybersecurity projects, technical skills, internship experience, education and credentials.
-
-<details>
-<summary><strong>View engineering focus and technology stack</strong></summary>
-
-<br>
-
-#### Engineering Focus
-
-- Responsive professional presentation.
-- Structured technical documentation.
-- Security-conscious web development.
-- Accessibility and performance considerations.
-- Privacy-aware content management.
-- Version control and controlled release workflows.
-- Backup and recovery practices.
-- HTTPS deployment and SEO configuration.
-
-#### Technology Stack
-
 <p>
-  <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white" alt="Next.js" />
-  <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React" />
-  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
-  <img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white" alt="Tailwind CSS" />
-  <img src="https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white" alt="Vercel" />
+  <img src="https://img.shields.io/badge/PROFESSIONAL_PORTFOLIO-075985?style=flat-square" alt="Professional Portfolio" />
+  <img src="https://img.shields.io/badge/VERCEL-000000?style=flat-square&logo=vercel&logoColor=white" alt="Vercel" />
 </p>
 
-</details>
+<table>
+  <tr>
+    <td>
+      <strong>Professional Cybersecurity Portfolio Website</strong>
+      <p>A responsive, security-conscious portfolio showcasing my cybersecurity projects, technical skills, internship experience, education and credentials.</p>
+      <strong>Engineering Focus</strong>
+      <ul>
+        <li>Responsive professional presentation.</li>
+        <li>Security-conscious application development.</li>
+        <li>Structured technical documentation.</li>
+        <li>Accessibility and performance considerations.</li>
+        <li>Privacy-aware content management.</li>
+        <li>Version control and controlled releases.</li>
+        <li>Backup and recovery practices.</li>
+        <li>HTTPS deployment and SEO configuration.</li>
+      </ul>
+      <strong>Technology Stack</strong>
+      <p>Next.js · React · TypeScript · Tailwind CSS · Git · Vercel</p>
+      <a href="https://mayurpawar06.vercel.app/"><img src="https://img.shields.io/badge/EXPLORE_LIVE_PORTFOLIO-0369A1?style=for-the-badge&logo=vercel&logoColor=white" alt="Explore professional portfolio" /></a>
+    </td>
+  </tr>
+</table>
 
-<p>
-  <a href="https://mayurpawar06.vercel.app/">
-    <img src="https://img.shields.io/badge/EXPLORE_LIVE_PORTFOLIO-0284C7?style=for-the-badge&logo=vercel&logoColor=white" alt="Explore live professional portfolio" />
-  </a>
-</p>
-
----
+<!-- ==================== EDUCATION HUB ==================== -->
 
 ### 05 — Education Hub
 
-![Academic Project](https://img.shields.io/badge/ACADEMIC_PROJECT-475569?style=flat-square)
-![Web Development](https://img.shields.io/badge/FULL_STACK_DEVELOPMENT-0284C7?style=flat-square)
-
-An educational management system developed as a BCA academic minor project.
-
-**Project features:**
-
-- Educational note sharing.
-- Quiz management.
-- Performance analytics.
-- Student, teacher and administrator roles.
-
-<details>
-<summary><strong>View technology stack</strong></summary>
-
-<br>
-
 <p>
-  <img src="https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white" alt="PHP" />
-  <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white" alt="MySQL" />
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript" />
-  <img src="https://img.shields.io/badge/CSS-1572B6?style=flat-square&logo=css&logoColor=white" alt="CSS" />
+  <img src="https://img.shields.io/badge/FULL_STACK_DEVELOPMENT-075985?style=flat-square" alt="Full Stack Development" />
+  <img src="https://img.shields.io/badge/ACADEMIC_PROJECT-334155?style=flat-square" alt="Academic Project" />
 </p>
 
-</details>
-
-<p>
-  <a href="https://github.com/mayurpawar-coder/education_hub">
-    <img src="https://img.shields.io/badge/SOURCE_CODE-181717?style=for-the-badge&logo=github&logoColor=white" alt="Education Hub source code" />
-  </a>
-</p>
+<table>
+  <tr>
+    <td>
+      <strong>Educational Management System</strong>
+      <p>A full-stack educational management application developed as a BCA academic minor project.</p>
+      <strong>Project Features</strong>
+      <ul>
+        <li>Educational note sharing.</li>
+        <li>Quiz management.</li>
+        <li>Performance analytics.</li>
+        <li>Student, teacher and administrator roles.</li>
+      </ul>
+      <strong>Technology Stack</strong>
+      <p>PHP · MySQL · JavaScript · CSS</p>
+      <a href="https://github.com/mayurpawar-coder/education_hub"><img src="https://img.shields.io/badge/SOURCE_CODE-181717?style=for-the-badge&logo=github&logoColor=white" alt="Education Hub source code" /></a>
+    </td>
+  </tr>
+</table>
 
 ---
 
@@ -360,37 +342,41 @@ An educational management system developed as a BCA academic minor project.
 ### Cybersecurity & Security Operations
 
 <p>
-  <img src="https://img.shields.io/badge/SIEM_Concepts-0F172A?style=for-the-badge" alt="SIEM concepts" />
-  <img src="https://img.shields.io/badge/Log_Analysis-0284C7?style=for-the-badge" alt="Log analysis" />
-  <img src="https://img.shields.io/badge/Threat_Detection-0284C7?style=for-the-badge" alt="Threat detection" />
-  <img src="https://img.shields.io/badge/Network_Security-0F172A?style=for-the-badge" alt="Network security" />
-  <img src="https://img.shields.io/badge/Phishing_Analysis-0F172A?style=for-the-badge" alt="Phishing analysis" />
-  <img src="https://img.shields.io/badge/IDS_Concepts-0F172A?style=for-the-badge" alt="IDS concepts" />
+  <img src="https://img.shields.io/badge/SIEM_CONCEPTS-075985?style=for-the-badge" alt="SIEM Concepts" />
+  <img src="https://img.shields.io/badge/LOG_ANALYSIS-0369A1?style=for-the-badge" alt="Log Analysis" />
+  <img src="https://img.shields.io/badge/THREAT_DETECTION-0E7490?style=for-the-badge" alt="Threat Detection" />
+  <img src="https://img.shields.io/badge/NETWORK_SECURITY-075985?style=for-the-badge" alt="Network Security" />
+  <img src="https://img.shields.io/badge/PHISHING_ANALYSIS-0369A1?style=for-the-badge" alt="Phishing Analysis" />
+  <img src="https://img.shields.io/badge/IDS_CONCEPTS-0E7490?style=for-the-badge" alt="IDS Concepts" />
+  <img src="https://img.shields.io/badge/IAM_FUNDAMENTALS-0F766E?style=for-the-badge" alt="IAM Fundamentals" />
+  <img src="https://img.shields.io/badge/INCIDENT_RESPONSE_CONCEPTS-334155?style=for-the-badge" alt="Incident Response Concepts" />
 </p>
 
 | Security Domain | Knowledge & Practical Exposure |
 | :--- | :--- |
-| SIEM | Security monitoring and event analysis concepts |
-| Log Analysis | Security log analysis project and sign-in log triage exercises |
-| Threat Detection | Suspicious activity identification through projects and assessments |
-| Phishing Analysis | Phishing message analysis and suspicious URL characteristics |
-| IDS | Intrusion detection system fundamentals |
-| Network Security | IP, DNS, DHCP and networking fundamentals |
-| IAM | Identity and Access Management concepts and job simulation |
+| Security Monitoring | SIEM and security event monitoring concepts |
+| Security Log Analysis | Log analysis projects and assessment exercises |
+| Threat Detection | Suspicious activity identification |
+| Alert Triage | Foundational alert review and investigation concepts |
+| Phishing Analysis | Suspicious messages and URL characteristics |
+| Network Security | IP, DNS, DHCP and IDS fundamentals |
+| Identity & Access Management | IAM concepts and virtual job simulation |
 | Incident Response | Foundational concepts and virtual job simulation |
 | Security Automation | Python and agentic AI project implementation |
+
+<!-- ==================== PROGRAMMING ==================== -->
 
 ### Programming & Scripting
 
 <p>
   <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
   <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge" alt="SQL" />
-  <img src="https://img.shields.io/badge/PowerShell-5391FE?style=for-the-badge&logo=powershell&logoColor=white" alt="PowerShell" />
+  <img src="https://img.shields.io/badge/PowerShell-5391FE?style=for-the-badge" alt="PowerShell" />
 </p>
 
-- Python-based cybersecurity and data analytics projects.
-- SQL fundamentals.
-- PowerShell and command-line familiarity.
+Python-based security projects, SQL fundamentals, command-line operations and scripting familiarity.
+
+<!-- ==================== OPERATING SYSTEMS ==================== -->
 
 ### Operating Systems & Development Tools
 
@@ -401,53 +387,50 @@ An educational management system developed as a BCA academic minor project.
   <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
 </p>
 
-- Linux and Kali Linux environments.
-- Linux file permissions and terminal fundamentals.
-- Git version control and GitHub repository management.
+Linux environments, file permissions, terminal fundamentals, Git version control and GitHub repository management.
+
+<!-- ==================== AGENTIC AI ==================== -->
 
 ### Agentic AI & Security Automation
 
 <p>
-  <img src="https://img.shields.io/badge/Google_ADK-4285F4?style=for-the-badge&logo=google&logoColor=white" alt="Google Agent Development Kit" />
-  <img src="https://img.shields.io/badge/Gemini-8E75B2?style=for-the-badge" alt="Gemini" />
-  <img src="https://img.shields.io/badge/FastMCP-111827?style=for-the-badge" alt="FastMCP" />
-  <img src="https://img.shields.io/badge/MCP-111827?style=for-the-badge" alt="Model Context Protocol" />
+  <img src="https://img.shields.io/badge/Google_ADK-4285F4?style=for-the-badge&logo=google&logoColor=white" alt="Google ADK" />
+  <img src="https://img.shields.io/badge/Gemini-6D28D9?style=for-the-badge" alt="Gemini" />
+  <img src="https://img.shields.io/badge/FastMCP-334155?style=for-the-badge" alt="FastMCP" />
+  <img src="https://img.shields.io/badge/MODEL_CONTEXT_PROTOCOL-075985?style=for-the-badge" alt="Model Context Protocol" />
 </p>
 
-- Agentic AI project development.
-- Custom MCP tool implementation.
-- Google ADK and Gemini integration.
-- AI-assisted security log analysis.
+Project-based experience with agentic AI workflows, custom MCP tools and AI-assisted security log analysis.
 
-### Data Analytics
+<!-- ==================== DATA ANALYTICS ==================== -->
+
+### Data Analytics & Machine Learning
 
 <p>
   <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" alt="Pandas" />
   <img src="https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white" alt="Jupyter Notebook" />
-  <img src="https://img.shields.io/badge/Kaggle-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white" alt="Kaggle" />
+  <img src="https://img.shields.io/badge/Kaggle-0369A1?style=for-the-badge&logo=kaggle&logoColor=white" alt="Kaggle" />
 </p>
 
-- Data cleaning and preparation.
-- Exploratory data analysis.
-- Cybersecurity dataset analysis.
-- Machine learning fundamentals.
-- Analytical reporting.
+Data cleaning, exploratory data analysis, cybersecurity dataset analysis, machine learning fundamentals and analytical reporting.
+
+<!-- ==================== WEB DEVELOPMENT ==================== -->
 
 <details>
-<summary><strong>Additional project-based web development technologies</strong></summary>
+<summary><strong>Additional Project-Based Web Development Technologies</strong></summary>
 
-<br>
+<br/>
 
 <p>
-  <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white" alt="Next.js" />
-  <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React" />
-  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
-  <img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white" alt="Tailwind CSS" />
-  <img src="https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white" alt="PHP" />
-  <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white" alt="MySQL" />
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript" />
-  <img src="https://img.shields.io/badge/CSS-1572B6?style=flat-square&logo=css&logoColor=white" alt="CSS" />
-  <img src="https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white" alt="Vercel" />
+  <img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white" alt="Next.js" />
+  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React" />
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" />
+  <img src="https://img.shields.io/badge/Tailwind_CSS-0891B2?style=for-the-badge&logo=tailwindcss&logoColor=white" alt="Tailwind CSS" />
+  <img src="https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white" alt="PHP" />
+  <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL" />
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
+  <img src="https://img.shields.io/badge/CSS-1572B6?style=for-the-badge" alt="CSS" />
+  <img src="https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Vercel" />
 </p>
 
 These technologies are associated with my academic and professional portfolio projects and complement my primary cybersecurity focus.
@@ -456,11 +439,16 @@ These technologies are associated with my academic and professional portfolio pr
 
 ---
 
-<!-- ==================== SOC WORKFLOW ==================== -->
+<!-- ==================== SECURITY OPERATIONS WORKFLOW ==================== -->
 
 ## Security Operations Focus
 
-My learning and project work are centered on understanding the security event lifecycle, from monitoring and detection to investigation, documentation and escalation.
+<p align="center">
+  <img src="https://img.shields.io/badge/MONITOR-075985?style=for-the-badge" alt="Monitor" />
+  <img src="https://img.shields.io/badge/DETECT-0369A1?style=for-the-badge" alt="Detect" />
+  <img src="https://img.shields.io/badge/INVESTIGATE-0E7490?style=for-the-badge" alt="Investigate" />
+  <img src="https://img.shields.io/badge/DEFEND-0F766E?style=for-the-badge" alt="Defend" />
+</p>
 
 ```mermaid
 flowchart TD
@@ -468,15 +456,25 @@ flowchart TD
     B --> C[Detection and Alert Generation]
     C --> D[Alert Validation and Triage]
     D --> E[Investigation]
-    E --> F{Suspicious Activity Confirmed?}
-    F -->|Yes| G[Document and Escalate]
+    E --> F{Escalation Required?}
+    F -->|Yes| G[Document Evidence and Escalate]
     F -->|No| H[Document Disposition]
     G --> I[Authorized Response Team]
-    H --> J[Continuous Improvement]
-    I --> J
+    I --> J[Review and Improvement]
+    H --> J
+
+    classDef monitoring fill:#075985,color:#ffffff,stroke:#38bdf8;
+    classDef investigation fill:#0e7490,color:#ffffff,stroke:#67e8f9;
+    classDef decision fill:#92400e,color:#ffffff,stroke:#fbbf24;
+    classDef response fill:#0f766e,color:#ffffff,stroke:#5eead4;
+
+    class A,B,C monitoring;
+    class D,E investigation;
+    class F decision;
+    class G,H,I,J response;
 ```
 
-This is a simplified conceptual SOC workflow representing my current learning focus. It does not represent production SOC employment or an operational monitoring environment.
+This simplified conceptual workflow represents my current understanding and learning focus in security operations. It does not represent employment in a production SOC environment.
 
 ---
 
@@ -484,52 +482,57 @@ This is a simplified conceptual SOC workflow representing my current learning fo
 
 ## Internship Experience
 
-### Cybersecurity Intern
+<!-- ==================== CYBERSECURITY INTERNSHIP ==================== -->
 
-**EWB Edutech Pvt. Ltd.**
+<table>
+  <tr>
+    <td>
+      <h3>Cybersecurity Intern</h3>
+      <strong>EWB Edutech Pvt. Ltd.</strong>
+      <br/><br/>
+      <img src="https://img.shields.io/badge/SEP_2026-OCT_2026-334155?style=flat-square" alt="September 2026 to October 2026" />
+      <img src="https://img.shields.io/badge/REMOTE-075985?style=flat-square" alt="Remote Internship" />
+      <img src="https://img.shields.io/badge/CYBERSECURITY-0E7490?style=flat-square" alt="Cybersecurity" />
+      <p>Completed a one-month mentor-led cybersecurity internship covering security fundamentals, Linux and networking.</p>
+      <strong>Activities and Learning Outcomes</strong>
+      <ul>
+        <li>Practiced Kali Linux environment setup.</li>
+        <li>Studied Linux file permissions and command-line fundamentals.</li>
+        <li>Developed foundational networking knowledge covering IP, DNS and DHCP.</li>
+        <li>Completed assigned cybersecurity learning activities and assessments.</li>
+      </ul>
+      <strong>Technical Focus</strong>
+      <p>Kali Linux · Networking · Linux Fundamentals · Cybersecurity</p>
+    </td>
+  </tr>
+</table>
 
-September 2026 – October 2026 | Remote
+<!-- ==================== DATA ANALYTICS INTERNSHIP ==================== -->
 
-![Cybersecurity](https://img.shields.io/badge/DOMAIN-CYBERSECURITY-0284C7?style=flat-square)
-![Internship](https://img.shields.io/badge/EXPERIENCE-INTERNSHIP-475569?style=flat-square)
-
-Completed a one-month mentor-led cybersecurity program covering security fundamentals, Kali Linux and networking.
-
-**Activities and learning outcomes:**
-
-- Practiced Kali Linux lab setup.
-- Studied Linux file permissions.
-- Developed foundational networking knowledge, including IP, DNS and DHCP.
-- Completed weekly assessments and assigned tasks.
-- Practiced threat spotting by analyzing a phishing message.
-- Triaged sign-in logs during a security foundations assessment.
-
-**Technical Focus:** Kali Linux · Networking · Phishing Analysis · Log Triage · Cybersecurity Fundamentals
-
----
-
-### Data Analytics with AI Intern
-
-**IBM SkillsBuild — AICTE and BharatCares**
-
-August 2026 – September 2026 | Remote
-
-![Analytics](https://img.shields.io/badge/DOMAIN-DATA_ANALYTICS-0284C7?style=flat-square)
-![Internship](https://img.shields.io/badge/EXPERIENCE-INTERNSHIP-475569?style=flat-square)
-
-Completed a six-week virtual program covering data cleaning, exploratory data analysis and machine learning fundamentals through mentor-led masterclasses and the IBM SkillsBuild learning plan.
-
-**Activities and learning outcomes:**
-
-- Studied data cleaning and preparation.
-- Practiced exploratory data analysis.
-- Developed foundational knowledge of machine learning.
-- Analyzed a public Kaggle dataset of global cybersecurity threats covering 2015–2024 using Python.
-- Submitted project code, an analysis report and a GitHub repository.
-
-**Technical Focus:** Python · Data Analytics · EDA · Cybersecurity Data
-
-[View Internship Final Project](https://github.com/mayurpawar-coder/cybersecurity-threats-analysis)
+<table>
+  <tr>
+    <td>
+      <h3>Data Analytics with AI Intern</h3>
+      <strong>IBM SkillsBuild — AICTE and BharatCares</strong>
+      <br/><br/>
+      <img src="https://img.shields.io/badge/AUG_2026-SEP_2026-334155?style=flat-square" alt="August 2026 to September 2026" />
+      <img src="https://img.shields.io/badge/REMOTE-075985?style=flat-square" alt="Remote Internship" />
+      <img src="https://img.shields.io/badge/DATA_ANALYTICS-0E7490?style=flat-square" alt="Data Analytics" />
+      <p>Completed a six-week virtual internship program covering data analytics and machine learning fundamentals.</p>
+      <strong>Activities and Learning Outcomes</strong>
+      <ul>
+        <li>Practiced data cleaning and preparation.</li>
+        <li>Performed exploratory data analysis.</li>
+        <li>Developed foundational knowledge of machine learning.</li>
+        <li>Analyzed a public cybersecurity threat dataset using Python.</li>
+        <li>Completed a cybersecurity-focused data analytics final project.</li>
+      </ul>
+      <strong>Technical Focus</strong>
+      <p>Python · Data Analytics · EDA · Cybersecurity Data</p>
+      <a href="https://github.com/mayurpawar-coder/cybersecurity-threats-analysis"><img src="https://img.shields.io/badge/VIEW_FINAL_PROJECT-0369A1?style=for-the-badge&logo=github&logoColor=white" alt="View internship final project" /></a>
+    </td>
+  </tr>
+</table>
 
 ---
 
@@ -539,27 +542,57 @@ Completed a six-week virtual program covering data cleaning, exploratory data an
 
 ### Professional Certificate
 
-<p>
-  <img src="https://img.shields.io/badge/Google-Cybersecurity_Professional_Certificate-4285F4?style=for-the-badge&logo=google&logoColor=white" alt="Google Cybersecurity Professional Certificate" />
-</p>
+<table>
+  <tr>
+    <td align="center" width="100%">
+      <img src="https://img.shields.io/badge/GOOGLE-CYBERSECURITY-4285F4?style=for-the-badge&logo=google&logoColor=white" alt="Google Cybersecurity" />
+      <h3>Google Cybersecurity Professional Certificate</h3>
+      <strong>Google / Coursera</strong>
+      <br/><br/>
+      Security Fundamentals · Security Operations
+      <br/>
+      Networks · Linux · Python · Detection and Response
+      <br/><br/>
+      <img src="https://img.shields.io/badge/PROFESSIONAL_CERTIFICATE-0F766E?style=flat-square" alt="Professional Certificate" />
+    </td>
+  </tr>
+</table>
 
-| Credential | Provider | Completed |
-| :--- | :--- | :--- |
-| Google Cybersecurity Professional Certificate | Google / Coursera | May 2026 |
+<!-- ==================== VIRTUAL JOB SIMULATIONS ==================== -->
 
 ### Virtual Job Simulations
 
-| Program | Organization / Platform | Completed |
-| :--- | :--- | :--- |
-| Cyber Job Simulation | Deloitte Australia / Forage | April 2026 |
-| Cybersecurity Analyst Job Simulation (IAM) | TATA / Forage | April 2026 |
+<table>
+  <tr>
+    <td align="center" width="50%">
+      <img src="https://img.shields.io/badge/TATA-CYBERSECURITY-075985?style=for-the-badge" alt="TATA Cybersecurity" />
+      <br/><br/>
+      <strong>Cybersecurity Analyst Job Simulation</strong>
+      <br/><br/>
+      Identity & Access Management
+      <br/><br/>
+      TATA / Forage
+      <br/><br/>
+      <img src="https://img.shields.io/badge/JOB_SIMULATION-334155?style=flat-square" alt="Job Simulation" />
+    </td>
+    <td align="center" width="50%">
+      <img src="https://img.shields.io/badge/DELOITTE-CYBER-166534?style=for-the-badge" alt="Deloitte Cyber" />
+      <br/><br/>
+      <strong>Cyber Job Simulation</strong>
+      <br/><br/>
+      Cybersecurity
+      <br/><br/>
+      Deloitte Australia / Forage
+      <br/><br/>
+      <img src="https://img.shields.io/badge/JOB_SIMULATION-334155?style=flat-square" alt="Job Simulation" />
+    </td>
+  </tr>
+</table>
 
-These virtual job simulations represent educational experience and do not constitute employment with the respective organizations.
+Virtual job simulations represent educational experience and do not constitute employment with the respective organizations.
 
-<p>
-  <a href="https://www.credly.com/users/mayur-pawar.4e490cbb">
-    <img src="https://img.shields.io/badge/EXPLORE_DIGITAL_CREDENTIALS-FF6B00?style=for-the-badge&logo=credly&logoColor=white" alt="Explore digital credentials on Credly" />
-  </a>
+<p align="center">
+  <a href="https://www.credly.com/users/mayur-pawar.4e490cbb"><img src="https://img.shields.io/badge/EXPLORE_DIGITAL_CREDENTIALS-B45309?style=for-the-badge&logo=credly&logoColor=white" alt="Explore digital credentials on Credly" /></a>
 </p>
 
 ---
@@ -568,18 +601,26 @@ These virtual job simulations represent educational experience and do not consti
 
 ## Education
 
-### Bachelor of Computer Applications (Information Technology)
-
-**Deogiri College**
-
-Chhatrapati Sambhajinagar, Maharashtra, India
-
-November 2024 – May 2027 (Expected)
+<table>
+  <tr>
+    <td align="center" width="100%">
+      <img src="https://img.shields.io/badge/BCA-INFORMATION_TECHNOLOGY-075985?style=for-the-badge" alt="BCA Information Technology" />
+      <h3>Bachelor of Computer Applications (Information Technology)</h3>
+      <strong>Deogiri College</strong>
+      <br/><br/>
+      Chhatrapati Sambhajinagar, Maharashtra, India
+      <br/><br/>
+      November 2024 – Present
+      <br/><br/>
+      <img src="https://img.shields.io/badge/UNDERGRADUATE-IN_PROGRESS-0369A1?style=flat-square" alt="Undergraduate degree in progress" />
+    </td>
+  </tr>
+</table>
 
 <details>
-<summary><strong>View relevant academic coursework</strong></summary>
+<summary><strong>Relevant Academic Coursework</strong></summary>
 
-<br>
+<br/>
 
 - Basics of Network and Cybersecurity.
 - Web Application Development using PHP.
@@ -595,37 +636,67 @@ November 2024 – May 2027 (Expected)
 
 ## Professional Development
 
-I am continuously developing my knowledge and practical capabilities in defensive cybersecurity.
-
-| Development Area | Current Focus |
-| :--- | :--- |
-| Security Operations | SOC Level 1 monitoring and investigation fundamentals |
-| SIEM | Practical security event monitoring and analysis |
-| Threat Detection | Recognition and validation of suspicious activity |
-| Incident Response | Investigation, documentation and escalation concepts |
-| Linux | System and command-line fundamentals |
-| Network Security | Network activity and security fundamentals |
-| Python Automation | Practical security scripting |
-| Agentic AI | Responsible AI-assisted cybersecurity workflows |
+<table>
+  <tr>
+    <td align="center" width="50%">
+      <img src="https://img.shields.io/badge/SOC_OPERATIONS-075985?style=for-the-badge" alt="SOC Operations" />
+      <br/><br/>
+      Monitoring, alert triage and investigation fundamentals.
+    </td>
+    <td align="center" width="50%">
+      <img src="https://img.shields.io/badge/SIEM_AND_LOG_ANALYSIS-0369A1?style=for-the-badge" alt="SIEM and Log Analysis" />
+      <br/><br/>
+      Security event analysis and practical monitoring capabilities.
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="50%">
+      <img src="https://img.shields.io/badge/INCIDENT_RESPONSE-0E7490?style=for-the-badge" alt="Incident Response" />
+      <br/><br/>
+      Investigation, evidence documentation and escalation.
+    </td>
+    <td align="center" width="50%">
+      <img src="https://img.shields.io/badge/SECURITY_AUTOMATION-0F766E?style=for-the-badge" alt="Security Automation" />
+      <br/><br/>
+      Python-based security projects and responsible AI workflows.
+    </td>
+  </tr>
+</table>
 
 <details>
-<summary><strong>Security engineering principles I aim to follow</strong></summary>
+<summary><strong>Security Engineering Principles</strong></summary>
 
-<br>
+<br/>
 
-| Principle | Approach |
+| Principle | Professional Approach |
 | :--- | :--- |
 | Security by Design | Consider security throughout development |
-| Least Privilege | Minimize unnecessary access |
+| Least Privilege | Minimize unnecessary access and permissions |
 | Defense in Depth | Consider multiple layers of protection |
-| Privacy by Design | Protect sensitive and unpublished information |
+| Privacy by Design | Protect sensitive information |
 | Evidence-Based Analysis | Separate observations from assumptions |
 | Responsible Automation | Maintain appropriate human oversight |
 | Controlled Releases | Validate changes before publication |
-| Recovery Readiness | Maintain backups and verify recovery |
-| Continuous Learning | Improve through practical work and reflection |
+| Recovery Readiness | Maintain backups and verify restoration |
+| Continuous Learning | Improve through practical work |
 
 </details>
+
+---
+
+<!-- ==================== CYBERSECURITY LEARNING ==================== -->
+
+## Cybersecurity Learning Notes
+
+<table>
+  <tr>
+    <td>
+      <strong>Security 101 Notes</strong>
+      <p>A repository documenting foundational cybersecurity concepts and continuous technical learning.</p>
+      <a href="https://github.com/mayurpawar-coder/security-101-notes"><img src="https://img.shields.io/badge/EXPLORE_SECURITY_NOTES-075985?style=for-the-badge&logo=github&logoColor=white" alt="Explore cybersecurity learning notes" /></a>
+    </td>
+  </tr>
+</table>
 
 ---
 
@@ -634,78 +705,68 @@ I am continuously developing my knowledge and practical capabilities in defensiv
 ## GitHub Activity
 
 <p align="center">
-  <a href="https://github.com/mayurpawar-coder">
-    <img src="https://github-readme-stats.vercel.app/api?username=mayurpawar-coder&show_icons=true&theme=github_dark&hide_border=true&title_color=38BDF8&icon_color=38BDF8" width="48%" alt="GitHub repository statistics" />
-  </a>
-  <a href="https://github.com/mayurpawar-coder?tab=repositories">
-    <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=mayurpawar-coder&layout=compact&theme=github_dark&hide_border=true&title_color=38BDF8" width="40%" alt="Repository programming language distribution" />
-  </a>
+  <img src="https://github-readme-stats.vercel.app/api?username=mayurpawar-coder&show_icons=true&theme=github_dark&hide_border=true&title_color=38BDF8&icon_color=38BDF8&text_color=C9D1D9&bg_color=0D1117" width="48%" alt="GitHub repository statistics" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=mayurpawar-coder&layout=compact&theme=github_dark&hide_border=true&title_color=38BDF8&text_color=C9D1D9&bg_color=0D1117" width="40%" alt="GitHub repository language distribution" />
 </p>
 
 <details>
-<summary><strong>View contribution activity graph</strong></summary>
+<summary><strong>Explore Contribution Activity Graph</strong></summary>
 
-<br>
+<br/>
 
 <p align="center">
-  <a href="https://github.com/mayurpawar-coder">
-    <img src="https://github-readme-activity-graph.vercel.app/graph?username=mayurpawar-coder&theme=github-dark&hide_border=true&color=38BDF8&line=38BDF8&point=FFFFFF" width="100%" alt="GitHub contribution activity graph" />
-  </a>
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=mayurpawar-coder&bg_color=0D1117&color=38BDF8&line=38BDF8&point=FFFFFF&hide_border=true" width="100%" alt="GitHub contribution activity graph" />
 </p>
 
 </details>
 
-Repository statistics and language distributions reflect available GitHub activity, not direct measurements of technical proficiency.
-
 <p align="center">
-  <a href="https://github.com/mayurpawar-coder?tab=repositories">
-    <img src="https://img.shields.io/badge/VIEW_ALL_REPOSITORIES-181717?style=for-the-badge&logo=github&logoColor=white" alt="View all public repositories" />
-  </a>
-  <a href="https://github.com/mayurpawar-coder">
-    <img src="https://img.shields.io/badge/VIEW_GITHUB_ACTIVITY-0284C7?style=for-the-badge&logo=github&logoColor=white" alt="View native GitHub activity" />
-  </a>
+  <a href="https://github.com/mayurpawar-coder?tab=repositories"><img src="https://img.shields.io/badge/ALL_REPOSITORIES-181717?style=for-the-badge&logo=github&logoColor=white" alt="View all public repositories" /></a>
+  <a href="https://github.com/mayurpawar-coder"><img src="https://img.shields.io/badge/GITHUB_ACTIVITY-075985?style=for-the-badge&logo=github&logoColor=white" alt="View native GitHub activity" /></a>
 </p>
 
----
-
-<!-- ==================== KNOWLEDGE REPOSITORY ==================== -->
-
-## Cybersecurity Learning Notes
-
-[![Security Notes](https://img.shields.io/badge/SECURITY_101_NOTES-0F172A?style=for-the-badge&logo=github&logoColor=white)](https://github.com/mayurpawar-coder/security-101-notes)
-
-A repository dedicated to documenting cybersecurity learning and foundational security concepts.
+GitHub statistics reflect repository activity and language distribution, not direct measurements of technical proficiency.
 
 ---
 
-<!-- ==================== CONNECT ==================== -->
+<!-- ==================== PROFESSIONAL CONNECTIONS ==================== -->
 
 ## Connect With Me
+
+<p align="center">
+  <img src="https://img.shields.io/badge/OPEN_TO_PROFESSIONAL_OPPORTUNITIES-15803D?style=for-the-badge" alt="Open to professional opportunities" />
+</p>
 
 I am open to **entry-level SOC Analyst roles, cybersecurity internships and professional learning opportunities**.
 
 I welcome professional connections, technical discussions and collaborative learning in cybersecurity, security operations, threat detection and responsible security automation.
 
-<p align="center">
-  <a href="https://mayurpawar06.vercel.app/">
-    <img src="https://img.shields.io/badge/PROFESSIONAL_PORTFOLIO-0284C7?style=for-the-badge&logo=vercel&logoColor=white" alt="Professional portfolio" />
-  </a>
-  <a href="https://www.linkedin.com/in/mayur-pawar-071081344/">
-    <img src="https://img.shields.io/badge/CONNECT_ON_LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="Connect on LinkedIn" />
-  </a>
-</p>
-
-<p align="center">
-  <a href="https://github.com/mayurpawar-coder">
-    <img src="https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-  </a>
-  <a href="https://www.kaggle.com/mayurganeshpawar">
-    <img src="https://img.shields.io/badge/KAGGLE-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white" alt="Kaggle" />
-  </a>
-  <a href="https://www.credly.com/users/mayur-pawar.4e490cbb">
-    <img src="https://img.shields.io/badge/CREDLY-FF6B00?style=for-the-badge&logo=credly&logoColor=white" alt="Credly" />
-  </a>
-</p>
+<table>
+  <tr>
+    <td align="center" width="50%">
+      <a href="https://mayurpawar06.vercel.app/"><img src="https://img.shields.io/badge/PROFESSIONAL_PORTFOLIO-075985?style=for-the-badge&logo=vercel&logoColor=white" alt="Professional Portfolio" /></a>
+      <br/><br/>
+      Explore my projects and professional background.
+    </td>
+    <td align="center" width="50%">
+      <a href="https://www.linkedin.com/in/mayur-pawar-071081344/"><img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+      <br/><br/>
+      Professional networking and career opportunities.
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="50%">
+      <a href="https://www.kaggle.com/mayurganeshpawar"><img src="https://img.shields.io/badge/KAGGLE-0369A1?style=for-the-badge&logo=kaggle&logoColor=white" alt="Kaggle" /></a>
+      <br/><br/>
+      Data analytics and technical learning.
+    </td>
+    <td align="center" width="50%">
+      <a href="https://www.credly.com/users/mayur-pawar.4e490cbb"><img src="https://img.shields.io/badge/CREDLY-B45309?style=for-the-badge&logo=credly&logoColor=white" alt="Credly" /></a>
+      <br/><br/>
+      Digital credentials and professional development.
+    </td>
+  </tr>
+</table>
 
 ---
 
@@ -713,12 +774,27 @@ I welcome professional connections, technical discussions and collaborative lear
 
 <div align="center">
 
-### MONITOR. DETECT. INVESTIGATE. DEFEND.
+<h2>MONITOR. DETECT. INVESTIGATE. DEFEND.</h2>
 
-*Building a career in cybersecurity through practical projects, evidence-driven learning and responsible security engineering.*
+<img src="https://img.shields.io/badge/MONITOR-075985?style=for-the-badge" alt="Monitor" />
+<img src="https://img.shields.io/badge/DETECT-0369A1?style=for-the-badge" alt="Detect" />
+<img src="https://img.shields.io/badge/INVESTIGATE-0E7490?style=for-the-badge" alt="Investigate" />
+<img src="https://img.shields.io/badge/DEFEND-0F766E?style=for-the-badge" alt="Defend" />
 
-**Mayur Ganesh Pawar**
+<br/><br/>
+
+<strong>Mayur Ganesh Pawar</strong>
+
+<br/>
 
 Cybersecurity · Security Operations · Defensive Security
+
+<br/><br/>
+
+<em>Building a career through practical projects, evidence-driven learning and responsible security engineering.</em>
+
+<br/><br/>
+
+<a href="#about-me"><img src="https://img.shields.io/badge/BACK_TO_ABOUT_ME-334155?style=for-the-badge" alt="Back to About Me" /></a>
 
 </div>
