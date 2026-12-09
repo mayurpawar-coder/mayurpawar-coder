@@ -59,7 +59,7 @@
 ## About Me
 
 <p align="center">
-  <img src="./assets/mayurpawar.png" width="240" alt="Mayur Ganesh Pawar — AI-generated cybersecurity-themed portrait" />
+  <img src="./assets/mayurpawar.png" width="100%" alt="Mayur Ganesh Pawar — AI-generated cybersecurity-themed portrait" />
 </p>
 
 I am a **Bachelor of Computer Applications (Information Technology)** student at **Deogiri College**, targeting an entry-level **Security Operations Centre (SOC) Analyst** role.
@@ -273,41 +273,9 @@ Completed as the final project of the IBM SkillsBuild Data Analytics with AI pro
   </tr>
 </table>
 
-<!-- ==================== PROFESSIONAL PORTFOLIO ==================== -->
-
-### 04 — Mayur Pawar Cybersecurity Portfolio
-
-<p>
-  <img src="https://img.shields.io/badge/PROFESSIONAL_PORTFOLIO-075985?style=flat-square" alt="Professional Portfolio" />
-  <img src="https://img.shields.io/badge/VERCEL-000000?style=flat-square&logo=vercel&logoColor=white" alt="Vercel" />
-</p>
-
-<table>
-  <tr>
-    <td>
-      <strong>Professional Cybersecurity Portfolio Website</strong>
-      <p>A responsive, security-conscious portfolio showcasing my cybersecurity projects, technical skills, internship experience, education and credentials.</p>
-      <strong>Engineering Focus</strong>
-      <ul>
-        <li>Responsive professional presentation.</li>
-        <li>Security-conscious application development.</li>
-        <li>Structured technical documentation.</li>
-        <li>Accessibility and performance considerations.</li>
-        <li>Privacy-aware content management.</li>
-        <li>Version control and controlled releases.</li>
-        <li>Backup and recovery practices.</li>
-        <li>HTTPS deployment and SEO configuration.</li>
-      </ul>
-      <strong>Technology Stack</strong>
-      <p>Next.js · React · TypeScript · Tailwind CSS · Git · Vercel</p>
-      <a href="https://mayurpawar06.vercel.app/"><img src="https://img.shields.io/badge/EXPLORE_LIVE_PORTFOLIO-0369A1?style=for-the-badge&logo=vercel&logoColor=white" alt="Explore professional portfolio" /></a>
-    </td>
-  </tr>
-</table>
-
 <!-- ==================== EDUCATION HUB ==================== -->
 
-### 05 — Education Hub
+### 04 — Education Hub
 
 <p>
   <img src="https://img.shields.io/badge/FULL_STACK_DEVELOPMENT-075985?style=flat-square" alt="Full Stack Development" />
