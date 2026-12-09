@@ -875,15 +875,17 @@ Professional certificates, skill badges and virtual job simulations represent di
   <img src="https://img.shields.io/badge/DEVELOPMENT_STATISTICS-0369A1?style=for-the-badge" alt="Development Statistics" />
 </p>
 
+
 <!-- ==================== CONTRIBUTION GRAPH ==================== -->
 
 ### Contribution Activity Graph
 
 <p align="center">
   <a href="https://github.com/mayurpawar-coder">
-    <img src="https://github-readme-activity-graph.vercel.app/graph?username=mayurpawar-coder&amp;bg_color=0D1117&amp;color=38BDF8&amp;line=38BDF8&amp;point=38BDF8&amp;area=true&amp;area_color=075985&amp;hide_border=true&amp;radius=10&amp;days=30&amp;custom_title=GitHub%20Contribution%20Activity" width="100%" alt="GitHub Contribution Activity Graph" />
+    <img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=mayurpawar-coder&amp;bg_color=0D1117&amp;color=38BDF8&amp;line=38BDF8&amp;point=38BDF8&amp;area=true&amp;area_color=075985&amp;hide_border=true&amp;radius=10&amp;days=30&amp;custom_title=GitHub%20Contribution%20Activity" width="100%" alt="GitHub Contribution Activity Graph" />
   </a>
 </p>
+
 
 <!-- ==================== CONTRIBUTION STATISTICS ==================== -->
 
