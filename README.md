@@ -59,7 +59,7 @@
 ## About Me
 
 <p align="center">
-  <img src="./assets/mayur-portrait.webp" width="240" alt="Mayur Ganesh Pawar — AI-generated cybersecurity-themed portrait" />
+  <img src="./assets/mayurpawar.png" width="240" alt="Mayur Ganesh Pawar — AI-generated cybersecurity-themed portrait" />
 </p>
 
 I am a **Bachelor of Computer Applications (Information Technology)** student at **Deogiri College**, targeting an entry-level **Security Operations Centre (SOC) Analyst** role.
